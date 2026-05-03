@@ -1,6 +1,6 @@
 # ProjetoMonitoramentoReservatorio# Controle de Níveis de Água - Simulação de Reservatório
 
-Este projeto é uma aplicação de console desenvolvida em **Python** que simula o monitoramento de um reservatório de água. O sistema utiliza a biblioteca `colorama` para exibir alertas visuais coloridos de acordo com o nível crítico de cada medição.
+Este projeto é uma aplicação de terminal desenvolvida em **Python** que simula o monitoramento de um reservatório de água. O sistema utiliza a biblioteca `colorama` para exibir alertas visuais coloridos de acordo com o nível crítico de cada medição.
 
 # Descrição do Projeto
 
