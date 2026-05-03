@@ -23,7 +23,6 @@ As competências aplicadas incluem:
 | Nível 4 | Alto | Ciano |
 | Nível 5 | Muito alto (alerta) | Azul |
 
-# Como executar o projeto
 
 # Pré-requisitos
 Certifique-se de ter o Python instalado em sua máquina. Você também precisará instalar a biblioteca `colorama`.
